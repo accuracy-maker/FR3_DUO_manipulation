@@ -2,6 +2,12 @@
 
 > **Note:** This project is an experimental trial built with **Google's Robotics Plugin** for Antigravity (`fr3-duo-control`, `mujoco-studio-sidecar`, `mujoco-studio`, `mujoco-gui`, and MuJoCo asset standards).
 
+## Demo
+
+[![FR3 Duo Bimanual 3-Floor Shelf Manipulation Demo](https://img.youtube.com/vi/m4uBR5v1aXE/hqdefault.jpg)](https://youtu.be/m4uBR5v1aXE)
+
+*Click the image above to watch the full simulation demo on [YouTube](https://youtu.be/m4uBR5v1aXE).*
+
 ## Overview
 
 A MuJoCo 4.1 physics simulation of a **Franka Research 3 Duo (`fr3_duo`)** dual-arm robot (two 7-DoF FR3 arms with Robotiq 2F-85 grippers) cooperatively grasping a `64 mm` cube and transporting it across a **3-floor shelving unit** while avoiding a toggleable shelf-front obstacle.
